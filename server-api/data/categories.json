@@ -1,0 +1,92 @@
+[
+  {
+    "slug": "erkek-saat",
+    "name": "Erkek Saat",
+    "shortLabel": "Erkek",
+    "description": "Dayanıklı, şık ve fonksiyonel erkek kol saatleri.",
+    "watchStyle": "round-chrono",
+    "accentColor": "#0b2240",
+    "productCount": 11
+  },
+  {
+    "slug": "kadin-saat",
+    "name": "Kadın Saat",
+    "shortLabel": "Kadın",
+    "description": "Zarif kadranlar ve günlük kullanıma uygun kompakt modeller.",
+    "watchStyle": "dress-analog",
+    "accentColor": "#8b4f6e",
+    "productCount": 11
+  },
+  {
+    "slug": "dijital-saat",
+    "name": "Dijital Saat",
+    "shortLabel": "Dijital",
+    "description": "Kronometre, alarm ve LED aydınlatmalı net LCD ekranlı modeller.",
+    "watchStyle": "octagon-digital",
+    "accentColor": "#0032a0",
+    "productCount": 11
+  },
+  {
+    "slug": "analog-saat",
+    "name": "Analog Saat",
+    "shortLabel": "Analog",
+    "description": "Zamansız ibreli tasarım, çelik ve deri kordon seçenekleri.",
+    "watchStyle": "dress-analog",
+    "accentColor": "#1f2937",
+    "productCount": 11
+  },
+  {
+    "slug": "vintage-retro",
+    "name": "Vintage & Retro",
+    "shortLabel": "Vintage",
+    "description": "80’ler ve 90’lardan ilham alan ikonik köşeli dijital tasarımlar.",
+    "watchStyle": "retro-rect",
+    "accentColor": "#b45309",
+    "productCount": 11
+  },
+  {
+    "slug": "kronograf",
+    "name": "Kronograf",
+    "shortLabel": "Kronograf",
+    "description": "Çoklu alt kadranlı, takimetreli hassas zaman ölçüm saatleri.",
+    "watchStyle": "round-chrono",
+    "accentColor": "#0f172a",
+    "productCount": 11
+  },
+  {
+    "slug": "outdoor-spor",
+    "name": "Outdoor & Spor",
+    "shortLabel": "Outdoor",
+    "description": "Pusula, barometre ve 20 ATM suya dayanıklı macera saatleri.",
+    "watchStyle": "outdoor-sensor",
+    "accentColor": "#14532d",
+    "productCount": 11
+  },
+  {
+    "slug": "akilli-bluetooth",
+    "name": "Bluetooth Bağlantılı",
+    "shortLabel": "Bluetooth",
+    "description": "Akıllı telefon eşleştirme, adım sayar ve otomatik saat ayarı.",
+    "watchStyle": "smart-square",
+    "accentColor": "#1d4ed8",
+    "productCount": 11
+  },
+  {
+    "slug": "hesap-makinesi",
+    "name": "Hesap Makineleri",
+    "shortLabel": "Hesap Mak.",
+    "description": "Bilimsel, mühendislik ve ofis kullanımı için güvenilir modeller.",
+    "watchStyle": "calculator",
+    "accentColor": "#374151",
+    "productCount": 10
+  },
+  {
+    "slug": "aksesuar-kordon",
+    "name": "Kordon & Aksesuar",
+    "shortLabel": "Aksesuar",
+    "description": "Yedek silikon, çelik ve kumaş kordonlar ile koruyucu aksesuarlar.",
+    "watchStyle": "strap",
+    "accentColor": "#4b5563",
+    "productCount": 10
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "slug": "g-core",
+    "name": "G-CORE",
+    "tagline": "Darbeye dayanıklı ikon",
+    "description": "Şok emici gövde yapısı ve 20 ATM su geçirmezliğiyle en zorlu koşullara hazır seri.",
+    "watchStyle": "octagon-digital",
+    "primaryColor": "#111827",
+    "accentColor": "#d9261c",
+    "productCount": 17
+  },
+  {
+    "slug": "b-active",
+    "name": "B-ACTIVE",
+    "tagline": "Kompakt, renkli, güçlü",
+    "description": "Günlük spor stiline uygun hafif ve darbeye dayanıklı kompakt tasarımlar.",
+    "watchStyle": "baby-compact",
+    "primaryColor": "#be185d",
+    "accentColor": "#f472b6",
+    "productCount": 8
+  },
+  {
+    "slug": "ediline",
+    "name": "EDILINE",
+    "tagline": "Hız ve hassasiyet",
+    "description": "Motor sporlarından ilham alan metal kronograf ve Bluetooth destekli modeller.",
+    "watchStyle": "round-chrono",
+    "primaryColor": "#0b2240",
+    "accentColor": "#0284c7",
+    "productCount": 15
+  },
+  {
+    "slug": "pro-peak",
+    "name": "PRO-PEAK",
+    "tagline": "Doğaya meydan oku",
+    "description": "Üçlü sensör, altimetre, barometre ve pusula özellikli outdoor serisi.",
+    "watchStyle": "outdoor-sensor",
+    "primaryColor": "#14532d",
+    "accentColor": "#eab308",
+    "productCount": 11
+  },
+  {
+    "slug": "shine-s",
+    "name": "SHINE-S",
+    "tagline": "Zarif ışıltı",
+    "description": "İnce kasa profili, safir cam ve minimalist kadranlarıyla zarif koleksiyon.",
+    "watchStyle": "dress-analog",
+    "primaryColor": "#7c3a57",
+    "accentColor": "#d4af37",
+    "productCount": 6
+  },
+  {
+    "slug": "vintage-x",
+    "name": "VINTAGE-X",
+    "tagline": "Zamansız retro çizgi",
+    "description": "İkonik sekizgen ve dikdörtgen dijital kasa formunu modern detaylarla buluşturur.",
+    "watchStyle": "retro-rect",
+    "primaryColor": "#78350f",
+    "accentColor": "#f59e0b",
+    "productCount": 13
+  },
+  {
+    "slug": "classic",
+    "name": "CLASSIC",
+    "tagline": "Her gün, her an",
+    "description": "Sade, ulaşılabilir ve uzun pil ömürlü günlük dijital/analog modeller.",
+    "watchStyle": "calculator",
+    "primaryColor": "#374151",
+    "accentColor": "#0032a0",
+    "productCount": 26
+  },
+  {
+    "slug": "enticer-m",
+    "name": "ENTICER-M",
+    "tagline": "Modern klasik analog",
+    "description": "İş ve günlük kombinlere uyum sağlayan paslanmaz çelik ve deri kordonlu saatler.",
+    "watchStyle": "sport-analog-digital",
+    "primaryColor": "#1e293b",
+    "accentColor": "#38bdf8",
+    "productCount": 12
+  }
+]

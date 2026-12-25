@@ -1,0 +1,58 @@
+[
+  {
+    "slug": "kis-sezonu-indirimi",
+    "title": "Kış Sezonu Fırsatları",
+    "subtitle": "Seçili G-CORE ve EDILINE serilerinde %25’e varan indirim",
+    "description": "Yeni sezona özel seçili dayanıklı ve kronograf modellerde sepette geçerli indirimleri kaçırmayın. Ücretsiz kargo ve 2 yıl garanti dahildir.",
+    "badgeText": "%25 İndirim",
+    "discountLabel": "%25’e varan",
+    "couponCode": "KRONO10",
+    "endsAt": "2026-12-31T23:59:59.000Z",
+    "bgColor": "#0b2240",
+    "accentColor": "#d9261c",
+    "watchStyle": "octagon-digital",
+    "productCount": 14
+  },
+  {
+    "slug": "vintage-ikonlar",
+    "title": "Retro İkonlar Koleksiyonu",
+    "subtitle": "VINTAGE-X serisinin altın, gümüş ve mat siyah klasikleri",
+    "description": "80’ler dijital mirasını bileğinizde taşıyın. Hafif çelik kordon ve uzun pil ömrüyle günlük stilin vazgeçilmez parçası.",
+    "badgeText": "Özel Seri",
+    "discountLabel": "%15 İndirim",
+    "couponCode": "RETRO15",
+    "endsAt": "2027-01-31T23:59:59.000Z",
+    "bgColor": "#1f2937",
+    "accentColor": "#f59e0b",
+    "watchStyle": "retro-rect",
+    "productCount": 18
+  },
+  {
+    "slug": "outdoor-macera",
+    "title": "Outdoor & Keşif Haftası",
+    "subtitle": "PRO-PEAK sensörlü modellerde ücretsiz yedek kordon fırsatı",
+    "description": "Doğa yürüyüşü, kamp ve su sporları için geliştirilmiş pusula, barometre ve termometre özellikli saatleri keşfedin.",
+    "badgeText": "Outdoor",
+    "discountLabel": "%20 İndirim",
+    "couponCode": "PEAK20",
+    "endsAt": "2027-02-15T23:59:59.000Z",
+    "bgColor": "#14532d",
+    "accentColor": "#facc15",
+    "watchStyle": "outdoor-sensor",
+    "productCount": 16
+  },
+  {
+    "slug": "ogrenci-teknoloji",
+    "title": "Kampüs & Ofis Paketi",
+    "subtitle": "Bilimsel hesap makineleri ve Bluetooth serilerde özel fiyat",
+    "description": "Mühendislik ve sınav dönemlerinin vazgeçilmez hesap makineleri ile Bluetooth bağlantılı akıllı saatlerde kampüs indirimi.",
+    "badgeText": "Kampüs",
+    "discountLabel": "%10 Ekstra",
+    "couponCode": "KAMPUS10",
+    "endsAt": "2027-03-01T23:59:59.000Z",
+    "bgColor": "#0032a0",
+    "accentColor": "#38bdf8",
+    "watchStyle": "calculator",
+    "productCount": 21
+  }
+]
