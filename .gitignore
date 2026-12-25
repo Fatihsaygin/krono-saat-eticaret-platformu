@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Nuxt build / output
+.nuxt/
+.output/
+dist
+
+# Environment variables (secret keys must never be committed)
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/

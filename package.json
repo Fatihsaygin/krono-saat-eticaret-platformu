@@ -1,0 +1,33 @@
+{
+  "name": "krono-casio-clone",
+  "private": true,
+  "type": "module",
+  "description": "Casio ilhamli e-ticaret on yuz klonu - Nuxt 3, Vue 3, TypeScript, Pinia, Atomic Design, Express JSON API ve Firebase",
+  "scripts": {
+    "dev": "nuxt dev",
+    "build": "nuxt build",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare",
+    "api": "node server-api/index.mjs",
+    "api:seed": "node server-api/generate-data.mjs",
+    "typecheck": "nuxt typecheck",
+    "start:all": "concurrently -n API,WEB -c cyan,green \"npm run api\" \"npm run dev\""
+  },
+  "dependencies": {
+    "@pinia/nuxt": "^0.10.1",
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "firebase": "^11.4.0",
+    "nuxt": "^3.16.2",
+    "pinia": "^3.0.1",
+    "vue": "^3.5.13",
+    "vue-router": "^4.5.0"
+  },
+  "devDependencies": {
+    "@nuxtjs/tailwindcss": "^6.13.2",
+    "concurrently": "^9.1.2",
+    "typescript": "^5.8.2",
+    "vue-tsc": "^2.2.8"
+  }
+}
