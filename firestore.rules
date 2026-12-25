@@ -1,0 +1,54 @@
+rules_version = '2';
+
+// Cloud Firestore Güvenlik Kuralları
+// Her kullanıcı yalnızca kendi profil, sepet, favori, adres ve sipariş verilerine erişebilir.
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    // 1. Kullanıcı profili
+    match /users/{userId} {
+      allow read, write: if isOwner(userId);
+    }
+
+    // 2. Sepet (kullanıcı bazlı tek doküman)
+    match /carts/{userId} {
+      allow read, write: if isOwner(userId);
+    }
+
+    // 3. Favoriler (kullanıcı bazlı tek doküman)
+    match /favorites/{userId} {
+      allow read, write: if isOwner(userId);
+    }
+
+    // 4. Adresler
+    match /addresses/{addressId} {
+      allow read, delete: if isSignedIn() && resource.data.userId == request.auth.uid;
+      allow create: if isSignedIn() && request.resource.data.userId == request.auth.uid;
+      allow update: if isSignedIn()
+        && resource.data.userId == request.auth.uid
+        && request.resource.data.userId == request.auth.uid;
+    }
+
+    // 5. Siparişler
+    match /orders/{orderId} {
+      allow read: if isSignedIn() && resource.data.userId == request.auth.uid;
+      allow create: if isSignedIn() && request.resource.data.userId == request.auth.uid;
+      allow update, delete: if false; // Siparişler istemci tarafından değiştirilemez / silinemez
+    }
+
+    // 6. Ürün yorumları (herkes okuyabilir, yalnızca sahibi yazabilir/silebilir)
+    match /reviews/{reviewId} {
+      allow read: if true;
+      allow create: if isSignedIn() && request.resource.data.userId == request.auth.uid;
+      allow update, delete: if isSignedIn() && resource.data.userId == request.auth.uid;
+    }
+  }
+}
