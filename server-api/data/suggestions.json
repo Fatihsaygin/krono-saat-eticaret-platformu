@@ -1,0 +1,74 @@
+[
+  {
+    "query": "G-CORE",
+    "label": "G-CORE Darbeye Dayanıklı Seri",
+    "type": "brand",
+    "targetUrl": "/brand/g-core"
+  },
+  {
+    "query": "EDILINE",
+    "label": "EDILINE Kronograf",
+    "type": "brand",
+    "targetUrl": "/brand/ediline"
+  },
+  {
+    "query": "VINTAGE-X",
+    "label": "VINTAGE-X Retro Saatler",
+    "type": "brand",
+    "targetUrl": "/brand/vintage-x"
+  },
+  {
+    "query": "PRO-PEAK",
+    "label": "PRO-PEAK Outdoor Sensörlü",
+    "type": "brand",
+    "targetUrl": "/brand/pro-peak"
+  },
+  {
+    "query": "dijital",
+    "label": "Dijital Saat",
+    "type": "category",
+    "targetUrl": "/category/dijital-saat"
+  },
+  {
+    "query": "kronograf",
+    "label": "Kronograf Modeller",
+    "type": "category",
+    "targetUrl": "/category/kronograf"
+  },
+  {
+    "query": "hesap",
+    "label": "Bilimsel Hesap Makinesi",
+    "type": "category",
+    "targetUrl": "/category/hesap-makinesi"
+  },
+  {
+    "query": "kordon",
+    "label": "Yedek Kordon & Aksesuar",
+    "type": "category",
+    "targetUrl": "/category/aksesuar-kordon"
+  },
+  {
+    "query": "çelik",
+    "label": "Çelik Kordonlu Saatler",
+    "type": "query",
+    "targetUrl": "/search?q=%C3%A7elik"
+  },
+  {
+    "query": "altın",
+    "label": "Altın Tonlu Modeller",
+    "type": "query",
+    "targetUrl": "/search?q=alt%C4%B1n"
+  },
+  {
+    "query": "bluetooth",
+    "label": "Bluetooth Bağlantılı Saatler",
+    "type": "query",
+    "targetUrl": "/search?q=bluetooth"
+  },
+  {
+    "query": "siyah",
+    "label": "Mat Siyah Koleksiyon",
+    "type": "query",
+    "targetUrl": "/search?q=siyah"
+  }
+]
